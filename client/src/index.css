@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ss-bg: var(--ss-bg);
+  --color-ss-bg-secondary: var(--ss-bg-secondary);
+  --color-ss-card: var(--ss-card);
+  --color-ss-elevated: var(--ss-elevated);
+  --color-ss-purple: #8B5CF6;
+  --color-ss-violet: #A78BFA;
+  --color-ss-cyan: #22D3EE;
+  --color-ss-green: #34D399;
+  --color-ss-amber: #FBBF24;
+  --color-ss-red: #FB7185;
+  --color-ss-text: var(--ss-text);
+  --color-ss-muted: var(--ss-muted);
+  --color-ss-border: var(--ss-border);
+}
+
+:root {
+  --ss-bg: #F4F6FA;
+  --ss-bg-secondary: #ECEFF6;
+  --ss-card: #FFFFFF;
+  --ss-elevated: #F8FAFC;
+  --ss-text: #0F172A;
+  --ss-muted: #52607A;
+  --ss-border: rgba(15, 23, 42, 0.11);
+  --ss-border-strong: rgba(15, 23, 42, 0.18);
+  --ss-glass: rgba(255, 255, 255, 0.78);
+  --ss-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.12);
+  color-scheme: light;
+}
+
+.dark {
+  --ss-bg: #0B1020;
+  --ss-bg-secondary: #11182B;
+  --ss-card: #151D32;
+  --ss-elevated: #1C2740;
+  --ss-text: #F8FAFC;
+  --ss-muted: #94A3B8;
+  --ss-border: rgba(148, 163, 184, 0.13);
+  --ss-border-strong: rgba(148, 163, 184, 0.24);
+  --ss-glass: rgba(17, 24, 43, 0.72);
+  --ss-shadow: 0 20px 44px -16px rgba(2, 6, 23, 0.65);
+  color-scheme: dark;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--ss-bg);
+  color: var(--ss-text);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--ss-bg);
+  color: var(--ss-text);
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-surface {
+  background: var(--ss-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--ss-border);
+}
+
+.ss-card {
+  background-color: var(--ss-card);
+  border: 1px solid var(--ss-border);
+}
+
+.ss-elevated {
+  background-color: var(--ss-elevated);
+  border: 1px solid var(--ss-border);
+}
+
+.ss-radial-hero {
+  background:
+    radial-gradient(ellipse 68% 52% at 50% -6%, rgba(139, 92, 246, 0.22), transparent 68%),
+    radial-gradient(ellipse 46% 38% at 86% 18%, rgba(34, 211, 238, 0.12), transparent 64%),
+    radial-gradient(ellipse 42% 36% at 14% 24%, rgba(167, 139, 250, 0.11), transparent 64%);
+}
+
+.ss-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.42);
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid #8B5CF6;
+  outline-offset: 2px;
+}
+
+/* Print layout for Career Passport */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-full {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+  }
+}

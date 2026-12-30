@@ -1,0 +1,3 @@
+# web/app is excluded by .gitignore but must ship with the Serverpod deploy.
+!web/app
+!web/app/**

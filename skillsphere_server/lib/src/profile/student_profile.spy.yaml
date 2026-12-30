@@ -1,0 +1,7 @@
+class: StudentProfile
+table: student_profile
+fields:
+  userIdentifier: String
+  data: String
+  createdAt: DateTime
+  updatedAt: DateTime
