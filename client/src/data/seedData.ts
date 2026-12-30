@@ -5,7 +5,7 @@ export const DEMO_EMAIL = 'demo@skillsphere.app';
 export const DEMO_PASSWORD = 'Password123!';
 export const SEEDED_VERSION = 3;
 
-export const AVATAR_DEMO_URL = '/src/assets/images/avatar_demo_profile.jpg';
+export const AVATAR_DEMO_URL = `${import.meta.env.BASE_URL}src/assets/images/avatar_demo_profile.jpg`;
 
 export const DEFAULT_SETTINGS: UserSettings = {
   theme: 'dark',
@@ -407,7 +407,7 @@ export function createInitialSeedState(): StoredAppState {
         githubUrl: 'https://github.com/ananya-dev/devflow-studio',
         liveUrl: 'https://devflow-demo.vercel.app',
         status: 'Completed',
-        imageUrl: '/src/assets/images/project_devflow_1798651163209.jpg',
+        imageUrl: `${import.meta.env.BASE_URL}src/assets/images/project_devflow_1798651163209.jpg`,
         createdAt: daysAgoIso(32),
         updatedAt: daysAgoIso(4),
         isSample: true,
@@ -423,7 +423,7 @@ export function createInitialSeedState(): StoredAppState {
         githubUrl: 'https://github.com/ananya-dev/finpulse-analytics',
         liveUrl: 'https://finpulse-student.vercel.app',
         status: 'Completed',
-        imageUrl: '/src/assets/images/project_finpulse_1798651163891.jpg',
+        imageUrl: `${import.meta.env.BASE_URL}src/assets/images/project_finpulse_1798651163891.jpg`,
         createdAt: daysAgoIso(22),
         updatedAt: daysAgoIso(7),
         isSample: true,
@@ -439,7 +439,7 @@ export function createInitialSeedState(): StoredAppState {
         githubUrl: 'https://github.com/ananya-dev/campushub',
         liveUrl: '',
         status: 'In Progress',
-        imageUrl: '/src/assets/images/project_campus_hub_1798651164886.jpg',
+        imageUrl: `${import.meta.env.BASE_URL}src/assets/images/project_campus_hub_1798651164886.jpg`,
         createdAt: daysAgoIso(14),
         updatedAt: daysAgoIso(2),
         isSample: true,
@@ -455,7 +455,7 @@ export function createInitialSeedState(): StoredAppState {
         githubUrl: 'https://github.com/ananya-dev/code-atlas',
         liveUrl: 'https://code-atlas-viz.vercel.app',
         status: 'Completed',
-        imageUrl: '/src/assets/images/project_code_atlas_1798651163971.jpg',
+        imageUrl: `${import.meta.env.BASE_URL}src/assets/images/project_code_atlas_1798651163971.jpg`,
         createdAt: daysAgoIso(10),
         updatedAt: daysAgoIso(1),
         isSample: true,

@@ -19,10 +19,10 @@ import { calculateProjectCompleteness } from '../services/calculations';
 import { ProjectItem, ProjectStatus } from '../types';
 
 const PRESET_IMAGES = [
-  { label: 'Dev Workspace', url: '/src/assets/images/project_devflow_1798651163209.jpg' },
-  { label: 'Analytics View', url: '/src/assets/images/project_finpulse_1798651163891.jpg' },
-  { label: 'Library Grid', url: '/src/assets/images/project_campus_hub_1798651164886.jpg' },
-  { label: 'Graph Node UI', url: '/src/assets/images/project_code_atlas_1798651163971.jpg' },
+  { label: 'Dev Workspace', url: `${import.meta.env.BASE_URL}src/assets/images/project_devflow_1798651163209.jpg` },
+  { label: 'Analytics View', url: `${import.meta.env.BASE_URL}src/assets/images/project_finpulse_1798651163891.jpg` },
+  { label: 'Library Grid', url: `${import.meta.env.BASE_URL}src/assets/images/project_campus_hub_1798651164886.jpg` },
+  { label: 'Graph Node UI', url: `${import.meta.env.BASE_URL}src/assets/images/project_code_atlas_1798651163971.jpg` },
 ];
 
 export default function ProjectVaultPage() {

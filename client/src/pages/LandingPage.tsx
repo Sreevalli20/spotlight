@@ -587,17 +587,17 @@ export default function LandingPage() {
                 {
                   title: 'DevFlow Sprint Studio',
                   meta: 'Web Application · Completed · 100% checklist',
-                  img: '/src/assets/images/project_devflow_1798651163209.jpg',
+                  img: `${import.meta.env.BASE_URL}src/assets/images/project_devflow_1798651163209.jpg`,
                 },
                 {
                   title: 'FinPulse Budget Analytics',
                   meta: 'Analytics Dashboard · Completed · 100% checklist',
-                  img: '/src/assets/images/project_finpulse_1798651163891.jpg',
+                  img: `${import.meta.env.BASE_URL}src/assets/images/project_finpulse_1798651163891.jpg`,
                 },
                 {
                   title: 'CodeAtlas Graph Explorer',
                   meta: 'Developer Tool · Completed · 100% checklist',
-                  img: '/src/assets/images/project_code_atlas_1798651163971.jpg',
+                  img: `${import.meta.env.BASE_URL}src/assets/images/project_code_atlas_1798651163971.jpg`,
                 },
               ].map((p) => (
                 <div key={p.title} className="group ss-card rounded-2xl overflow-hidden">

@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves project sites under /<repo>/; Serverpod Cloud serves
+    // at the domain root. GH_PAGES=1 selects the sub-path base.
+    base: process.env.GH_PAGES ? '/spotlight/' : '/',
     plugins: [
       react(),
       tailwindcss(),
